@@ -31,5 +31,6 @@
     "react": "^16.13.0",
     "react-dom": "^16.13.0",
     "react-facebook": "^8.1.4"
-  }
+  },
+  "packageManager": "yarn@1.22.19"
 }
