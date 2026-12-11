@@ -32,5 +32,9 @@
     "react-dom": "^16.13.0",
     "react-facebook": "^8.1.4"
   },
-  "packageManager": "yarn@1.22.19"
+  "packageManager": "yarn@1.22.19",
+  "resolutions": {
+    "node-sass": "npm:sass@1.32.13",
+    "sharp": "0.32.6"
+  }
 }

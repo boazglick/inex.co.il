@@ -1,3 +1,9 @@
+// Node 17+ (OpenSSL 3) dropped md4, which webpack 4 (Gatsby 2) uses for hashing.
+// Map it to sha256 so builds run on the Cloudflare Pages v3 image (Node 22).
+const crypto = require("crypto");
+const origCreateHash = crypto.createHash;
+crypto.createHash = (alg, ...args) => origCreateHash(alg === "md4" ? "sha256" : alg, ...args);
+
 // loading env
 const activeEnv = process.env.NODE_ENV || 'development'
 console.log(`Using environment config: '${activeEnv}'`)
